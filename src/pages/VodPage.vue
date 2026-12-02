@@ -109,7 +109,7 @@
 					</li>
 					<li>
 						<strong class="name_vod">
-							14. 머스크의 인공지능 회사 (xAI)
+							14. 머스크의 인공지능 회사 (SpaceXSI)
 						</strong>
 						<div class="wrap_frame">
 							<iframe width="560" height="315" src="https://www.youtube.com/embed/j6kVvvJN6TY?si=-pGHZzAdy_y3KSTH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

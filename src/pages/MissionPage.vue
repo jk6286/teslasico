@@ -3,10 +3,8 @@
     <div class="inner_cont">
       <h2 class="tit_mission">Tesla Mission</h2>
       <p class="desc_mission">
-        <strong>지속 가능한 에너지</strong> 사회로의 전 세계적 전환을 가속화<br />
-        <span class="txt_en">
-          Accelerate the world's transition to <strong>sustainable energy</strong>
-        </span>
+        <strong>놀라운 풍요</strong>의 세상을 만들어 가는 것<br />
+        <span class="txt_en"> Building a world of <strong>amazing abundance</strong> </span>
       </p>
     </div>
   </main>
