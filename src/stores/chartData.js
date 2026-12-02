@@ -17,10 +17,10 @@ export const useChartDataStore = defineStore('chartData', () => {
     // { year: 2019, quarter: 3, amount: { production: 97186, delivery: 96155 } },
     // { year: 2019, quarter: 4, amount: { production: 112095, delivery: 104891 } },
 
-    { year: 2020, quarter: 1, amount: { production: 88496, delivery: 102672 } },
-    { year: 2020, quarter: 2, amount: { production: 90891, delivery: 82272 } },
-    { year: 2020, quarter: 3, amount: { production: 139593, delivery: 145036 } },
-    { year: 2020, quarter: 4, amount: { production: 180667, delivery: 179757 } },
+    // { year: 2020, quarter: 1, amount: { production: 88496, delivery: 102672 } },
+    // { year: 2020, quarter: 2, amount: { production: 90891, delivery: 82272 } },
+    // { year: 2020, quarter: 3, amount: { production: 139593, delivery: 145036 } },
+    // { year: 2020, quarter: 4, amount: { production: 180667, delivery: 179757 } },
 
     { year: 2021, quarter: 1, amount: { production: 180338, delivery: 184877 } },
     { year: 2021, quarter: 2, amount: { production: 206421, delivery: 201304 } },
@@ -46,6 +46,10 @@ export const useChartDataStore = defineStore('chartData', () => {
     { year: 2025, quarter: 2, amount: { production: 410244, delivery: 384122 } },
     { year: 2025, quarter: 3, amount: { production: 447450, delivery: 497099 } },
     { year: 2025, quarter: 4, amount: { production: 434358, delivery: 418227 } },
+
+    { year: 2026, quarter: 1, amount: { production: 408386, delivery: 358023 } },
+    { year: 2026, quarter: 2, amount: { production: 451758, delivery: 480126 } },
+    { year: 2026, quarter: 3, amount: { production: 464391, delivery: 486532 } },
   ];
 
   const 분기별_생산_데이터 = 분기별_생산배송_데이터.map(({ amount }) => amount.production);
