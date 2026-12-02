@@ -1,22 +1,20 @@
-import { defineConfig, loadEnv } from 'vite';
-import autoprefixer from 'autoprefixer';
+import { defineConfig } from 'vite';
 import vue from '@vitejs/plugin-vue';
 
 // https://vitejs.dev/config/
-export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, process.cwd(), '');
-  const isProd = env.NODE_ENV === 'production' ? true : false;
-  
+export default defineConfig(() => {
   return {
     plugins: [vue()],
     resolve: {
-      alias: {
-        '@': '/src'
-      }
+      alias: [
+        { find: '@', replacement: '/src' },
+        // highcharts-vue(UMD)의 require('vue')가 템플릿 컴파일러 포함 빌드를 끌어오지 않도록 런타임 빌드로 고정
+        { find: /^vue$/, replacement: 'vue/dist/vue.runtime.esm-bundler.js' }
+      ]
     },
     build: {
       assetsInlineLimit: 0,
-      rollupOptions: {
+      rolldownOptions: {
         output: {
           entryFileNames: 'assets/main.js',
           chunkFileNames: 'assets/chunk.js',
@@ -33,16 +31,13 @@ export default defineConfig(({ mode }) => {
         }
       }
     },
+    dev: {
+      sourcemap: { css: true }
+    },
     css: {
-      devSourcemap: true,
-      postcss: {
-        plugins: [
-          isProd ? autoprefixer() : ''
-        ].filter(Boolean)
-      },
       preprocessorOptions: {
         scss: {
-          additionalData: '@import "./src/assets/scss/utility";', // utility.scss 파일을 전역으로 import
+          additionalData: '@import "@/assets/scss/utility";', // utility.scss 파일을 전역으로 import
         },
       },
     },
