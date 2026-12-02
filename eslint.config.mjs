@@ -24,7 +24,7 @@ export default defineConfig([
       'indent': ['error', 2],
       'vue/html-self-closing': ['error', {
         html: {
-          void: 'always', // img, input, br 태그 등과 같이 닫는 태그가 없는 태그들의 셀프 / 여부 (Prettier와 맞춤)
+          void: 'always', // img, input, br 태그 등과 같이 닫는 태그가 없는 태그들의 셀프 / 여부
           normal: 'never', // void element를 제외한 나머지 태그들의 셀프 / 여부
           component: 'always' // 컴포넌트 태그의 셀프 / 여부
         },
@@ -33,8 +33,9 @@ export default defineConfig([
       }],
       'vue/html-closing-bracket-newline': ['error', {
         singleline: 'never', // 태그가 싱글 라인일 경우 닫는 부호 > 를 다음 라인으로 내릴 것인지
-        multiline: 'always' // 태그가 멀티 라인일 경우 닫는 부호 > 를 다음 라인으로 내릴 것인지 (Prettier와 맞춤)
-      }]
+        multiline: 'always' // 태그가 멀티 라인일 경우 닫는 부호 > 를 다음 라인으로 내릴 것인지
+      }],
+      'vue/singleline-html-element-content-newline': 'off' // 짧은 태그 내용을 한 줄에 써도 허용
     }
   }
 ]);
